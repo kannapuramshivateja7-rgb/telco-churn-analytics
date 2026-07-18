@@ -32,9 +32,7 @@ IBM Telco Customer Churn dataset (~7,000 customers), including demographics, acc
 - Scatter plot: Tenure vs. Monthly Charges, colored by churn status
 - Cross-filtering between map and scatter plot
 - File: `Telco_Churn_Analysis.twbx`
-- **Live dashboard**: [add your Tableau Public link here]
-
-## Tools & Techniques
+- **Live dashboard**: https://public.tableau.com/views/Telco_Churn_Analysis_twbx/Dashboard2?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 - **Power BI**: Power Query (data cleaning, type conversion), DAX measures (`DIVIDE`, `CALCULATE`, `SUM`), binning, slicers
 - **Tableau**: Geographic mapping (Lat/Long), calculated color/size encodings, dashboard actions (filter-on-click), cross-chart interactivity
 - **Data cleaning**: handled blank/text-typed numeric fields, standardized categorical labels, removed data-entry errors
